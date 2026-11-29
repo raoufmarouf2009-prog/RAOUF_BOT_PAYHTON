@@ -1,0 +1,23 @@
+[
+  {
+    "username": "osuim_bot",
+    "title": "قناة الاشتراك الأساسية 1",
+    "link": "https://t.me/osuim_bot",
+    "is_invite_link": false,
+    "is_default": true
+  },
+  {
+    "username": "osuim_bot1",
+    "title": "قناة الاشتراك الأساسية 2",
+    "link": "https://t.me/osuim_bot1",
+    "is_invite_link": false,
+    "is_default": true
+  },
+  {
+    "username": "osuim_bot2",
+    "title": "قناة الاشتراك الأساسية 3",
+    "link": "https://t.me/osuim_bot2",
+    "is_invite_link": false,
+    "is_default": true
+  }
+]

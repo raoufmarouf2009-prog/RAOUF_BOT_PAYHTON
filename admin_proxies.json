@@ -1,0 +1,26 @@
+[
+  {
+    "url": "http://customer-resi_37e4e2e3-cc-dz-city-blida:i0Ucu07eB~bT@pr.oxylabs.io:7777",
+    "host": "pr.oxylabs.io",
+    "expires_at": null,
+    "status": "يعمل 🟢",
+    "added_at": "2026-11-18T16:14:39",
+    "checked_at": "2026-11-27T22:40:58"
+  },
+  {
+    "url": "http://customer-resi_47514582-cc-dz-city-blida:rN7xK+FbAwHO@pr.oxylabs.io:7777",
+    "host": "pr.oxylabs.io",
+    "expires_at": null,
+    "status": "يعمل 🟢",
+    "added_at": "2026-11-19T11:00:40",
+    "checked_at": "2026-11-27T22:40:59"
+  },
+  {
+    "url": "http://customer-resi_596ff574-cc-dz-city-blida:L0H=aE+a=hWv@pr.oxylabs.io:7777",
+    "host": "pr.oxylabs.io",
+    "expires_at": null,
+    "status": "يعمل 🟢",
+    "added_at": "2026-11-25T18:15:57",
+    "checked_at": "2026-11-27T22:41:00"
+  }
+]
